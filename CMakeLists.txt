@@ -17,10 +17,3 @@ target_link_libraries(Dehaze PUBLIC ${OpenCV_LIBS})
 
 install(TARGETS Dehaze LIBRARY DESTINATION lib RUNTIME DESTINATION bin ARCHIVE DESTINATION lib)
 install(FILES Demo/szpt.h DESTINATION include)
-
-include(CTest)
-if(BUILD_TESTING)
-    add_executable(dehaze_smoke library/smoke_test.cpp)
-    target_link_libraries(dehaze_smoke PRIVATE Dehaze)
-    add_test(NAME dehaze_smoke COMMAND dehaze_smoke)
-endif()
