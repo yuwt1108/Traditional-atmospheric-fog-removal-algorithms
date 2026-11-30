@@ -1,0 +1,16 @@
+.vs/
+*.vcxproj.user
+[Dd]ebug/
+[Rr]elease/
+x64/
+obj/
+build*/
+cmake-check/
+*.dll
+*.lib
+*.exe
+*.obj
+*.pdb
+*.exp
+*.log
+/测试处理/
